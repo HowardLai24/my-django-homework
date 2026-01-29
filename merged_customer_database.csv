@@ -1,0 +1,24 @@
+Customer_id,Last_name,First_name,Email,Bill_id,Bill_amount,Payment_effected,Incomplete_entity,Product_id,Product_name,Units_purchased,Telephone,Address
+C00001,Chan,Agnes,agines@gmail.com,B00001,1001.0,Y,N,P00001,Apple,3,,"1 King's Rd, Hong Kong"
+C00002,Cheng,Albert,albert@gmail.com,B00002,1002.0,Y,N,P00002,Banana,4,12345678.0,"2 King's Rd, Hong Kong"
+C00003,Cheung,Betty,betty@gmail.com,B00003,1003.0,Y,N,P00003,Cranberry,5,12345678.0,
+C00004,Dong,,billy@gmail.com,B00004,1004.0,Y,Y,P00004,Dumplings,6,12345678.0,"4 King's Rd, Hong Kong"
+C00005,Fok,Calvin,calvingmail.com,B00005,,Y,Y,P00005,Egg,7,12345678.0,"5 King's Rd, Hong Kong"
+C00006,,,,B00006,1006.0,Y,Y,P00006,Fish,8,,
+C00007,Gomng,David,david@gmail.com,B00007,1007.0,Y,N,P00007,Ginger,9,12345678.0,"7 King's Rd, Hong Kong"
+C00008,Ha,Dorothy,dorothy@gmail.com,B00008,1008.0,N,Y,,Hazelnut,10,12345678.0,"8 King's Rd, Hong Kong"
+C00009,Jin,Emily,emily@gmail.com,B00009,1009.0,N,N,P00009,Jackfruit,11,12345678.0,
+C00010,Kong,Fiona,,B00010,1010.0,Y,N,P00010,Kimchi,12,12345678.0,"10 King's Rd, Hong Kong"
+C00011,Kwong,George,georgegmail.com,B00011,1011.0,N,N,P00011,Lemon,13,12345678.0,"11 King's Rd, Hong Kong"
+C00012,Lam,Helen,helen@gmail.com,B00012,1012.0,N,Y,,,14,12345678.0,"12 King's Rd, Hong Kong"
+C00013,Lam,Ivy,ivy@gmail.com,B00013,1013.0,N,N,P00013,Noddle,15,12345678.0,"13 King's Rd, Hong Kong"
+C00014,Lee,John,john@gmail.com,B00014,1014.0,R,N,P00014,Orange,16,12345678.0,"14 King's Rd, Hong Kong"
+C00015,Lo,Johnny,johnnny@gmail.com,B00015,1015.0,N,N,P00015,Pinapple,17,12345678.0,"15 King's Rd, Hong Kong"
+C00016,Meng,Kenneth,,B00016,1016.0,N,N,P00016,Raspherry,18,12345678.0,"16 King's Rd, Hong Kong"
+C00017,Ng,Lary,lary@gmail.com,B00017,1017.0,N,N,P00017,Salmon,19,12345678.0,"17 King's Rd, Hong Kong"
+C00018,Ngai,Lily,lily@gmail.com,B00018,1018.0,N,N,P00018,Tart,20,12345678.0,"18 King's Rd, Hong Kong"
+C00019,,,,B00019,,R,Y,P00019,Udon,21,,
+C00020,Sit,Neil,neuil@gmail.com,B00020,1020.0,N,N,P00020,Veal,22,12345678.0,"20 King's Rd, Hong Kong"
+C00020,Sit,Neil,neuil@gmail.com,B00021,1018.0,N,N,P00018,Tart,21,12345678.0,"20 King's Rd, Hong Kong"
+C00020,Sit,Neil,neuil@gmail.com,B00022,,R,Y,P00019,Udon,21,12345678.0,"20 King's Rd, Hong Kong"
+C00020,Sit,Neil,neuil@gmail.com,B00023,1020.0,N,N,P00017,Salmon,22,12345678.0,"20 King's Rd, Hong Kong"
