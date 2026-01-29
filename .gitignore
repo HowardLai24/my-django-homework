@@ -1,0 +1,27 @@
+# Django
+*.pyc
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+db.sqlite3
+
+# Virtual environment
+venv/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+
+# Media / static files (optional - add if you don't want to upload large files)
+media/
+staticfiles/
